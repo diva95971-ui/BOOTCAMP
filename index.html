@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Netflix-style </title>
+
+  <!-- Google font -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- NAVBAR + HERO -->
+  <header class="hero">
+    <nav class="navbar">
+      <img class="logo" src="assets/netflix-logo-png-2562.png" alt="Netflix logo">
+      <div class="nav-controls">
+        <button class="language-btn">English <img src="assets/white-down-arrow-png-2.png" alt="v" /></button>
+        <button class="signin-btn">Sign In</button>
+      </div>
+    </nav>
+
+    <div class="hero-inner">
+      <h1>Unlimited movies, TV shows and more</h1>
+      <h2>Starts at ₹149. Cancel anytime.</h2>
+      <p class="lead">Ready to watch? Enter your email to create or restart your membership.</p>
+
+      <form class="email-signup" aria-label="Get started">
+        <input type="email" placeholder="Email address" required />
+        <button type="submit">Get Started &gt;</button>
+      </form>
+    </div>
+  </header>
+
+  <!-- TRENDING NOW -->
+  <section class="trending section">
+    <div class="section-inner">
+      <h3>Trending Now</h3>
+
+      <div class="trending-wrapper">
+        <button class="trending-arrow left" aria-label="Scroll left">&#10094;</button>
+
+        <div class="trending-container" role="list">
+          <img class="poster" src="assets/movie1.jpg"  alt="movie 1"  role="listitem">
+          <img class="poster" src="assets/movie2.jpg"  alt="movie 2"  role="listitem">
+          <img class="poster" src="assets/movie3.jpg"  alt="movie 3"  role="listitem">
+          <img class="poster" src="assets/movie4.jpg"  alt="movie 4"  role="listitem">
+          <img class="poster" src="assets/movie5.jpg"  alt="movie 5"  role="listitem">
+          <img class="poster" src="assets/movie6.jpg"  alt="movie 6"  role="listitem">
+          <img class="poster" src="assets/movie7.jpg"  alt="movie 7"  role="listitem">
+          <img class="poster" src="assets/movie8.jpg"  alt="movie 8"  role="listitem">
+          <img class="poster" src="assets/movie9.jpg"  alt="movie 9"  role="listitem">
+          <img class="poster" src="assets/movie10.jpg" alt="movie 10" role="listitem">
+        </div>
+
+        <button class="trending-arrow right" aria-label="Scroll right">&#10095;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- MORE REASONS -->
+  <section class="reasons section">
+    <div class="section-inner">
+      <h3>More reasons to join</h3>
+
+      <div class="reasons-grid">
+        <article class="reason-card">
+          <div class="icon-wrap" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 6h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2zm0 2v8h16V8H4zm5 12h6v2H9z"/></svg>
+          </div>
+          <h4>Enjoy on your TV</h4>
+          <p>Watch on Smart TVs, PlayStation, Xbox, Chromecast, Apple TV and more.</p>
+        </article>
+
+        <article class="reason-card">
+          <div class="icon-wrap" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 3v10.586l3.293-3.293 1.414 1.414L12 17.414l-4.707-4.707 1.414-1.414L11 13.586V3h2zM5 19h14v2H5v-2z"/></svg>
+          </div>
+          <h4>Download your shows</h4>
+          <p>Save your favourites and always have something to watch.</p>
+        </article>
+
+        <article class="reason-card">
+          <div class="icon-wrap" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v7H3V7zm-1 9h20v2H2z"/></svg>
+          </div>
+          <h4>Watch everywhere</h4>
+          <p>Stream on your phone, tablet, laptop and TV without limits.</p>
+        </article>
+
+        <article class="reason-card">
+          <div class="icon-wrap" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 12a5 5 0 1 0-5-5 5 5 0 0 0 5 5zm0 2c-4.418 0-8 2.239-8 5v1h16v-1c0-2.761-3.582-5-8-5z"/></svg>
+          </div>
+          <h4>Create profiles for kids</h4>
+          <p>Send kids on adventures with their favourite characters in a space made just for them.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq section">
+    <div class="section-inner">
+      <h3>Frequently Asked Questions</h3>
+
+      <ul class="accordion">
+        <li>
+          <button class="accordion-btn" aria-expanded="false">
+            <span>What is Netflix?</span>
+            <span class="acc-icon">+</span>
+          </button>
+          <div class="accordion-panel">
+            <p>Netflix is a streaming service with TV shows, movies, anime, documentaries and more on thousands of internet-connected devices.</p>
+          </div>
+        </li>
+
+        <li>
+          <button class="accordion-btn" aria-expanded="false">
+            <span>How much does Netflix cost?</span>
+            <span class="acc-icon">+</span>
+          </button>
+          <div class="accordion-panel">
+            <p>Plans range from ₹149 to ₹649 a month. No extra costs, no contracts.</p>
+          </div>
+        </li>
+
+        <li>
+          <button class="accordion-btn" aria-expanded="false">
+            <span>Where can I watch?</span>
+            <span class="acc-icon">+</span>
+          </button>
+          <div class="accordion-panel">
+            <p>Watch on supported phones, tablets, Smart TVs, game consoles, media players or on the web.</p>
+          </div>
+        </li>
+
+        <li>
+          <button class="accordion-btn" aria-expanded="false">
+            <span>How do I cancel?</span>
+            <span class="acc-icon">+</span>
+          </button>
+          <div class="accordion-panel">
+            <p>You can cancel online any time. No cancellation fees and no long-term contracts.</p>
+          </div>
+        </li>
+
+        <li>
+          <button class="accordion-btn" aria-expanded="false">
+            <span>What can I watch on Netflix?</span>
+            <span class="acc-icon">+</span>
+          </button>
+          <div class="accordion-panel">
+            <p>Netflix has a vast library of feature films, documentaries, TV shows, anime and Netflix originals.</p>
+          </div>
+        </li>
+      </ul>
+
+      <div class="faq-email">
+        <p>Ready to watch? Enter your email to create or restart your membership.</p>
+        <form class="email-signup" aria-label="Get started (FAQ)">
+          <input type="email" placeholder="Email address" required />
+          <button type="submit">Get Started &gt;</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="section-inner">
+      <p class="footer-call">Questions? Call 000-800-919-1694</p>
+
+      <div class="footer-grid">
+        <a href="#">FAQ</a><a href="#">Help Centre</a><a href="#">Account</a><a href="#">Media Centre</a>
+        <a href="#">Investor Relations</a><a href="#">Jobs</a><a href="#">Ways to Watch</a><a href="#">Terms of Use</a>
+        <a href="#">Privacy</a><a href="#">Cookie Preferences</a><a href="#">Corporate Information</a><a href="#">Contact Us</a>
+      </div>
+
+      <div class="footer-bottom">
+        <button class="language-btn footer-lang">English <img src="assets/white-down-arrow-png-2.png" alt=""></button>
+        <p class="country">Netflix India</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
